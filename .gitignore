@@ -1,0 +1,4 @@
+bank.db
+*.exe
+*.o
+.vscode/
